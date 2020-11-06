@@ -193,10 +193,9 @@ for force the element to get the focus.
 
 ### **7. What events from a TextBox could you use to build an autocomplete (auto fill) search control based on the text the user inputs in the TextBox?**
 
-> Answer
-
+> I will use the TextChanged event for compare with my List of strings added previously.
 
 
 ### **8. How can we know if a click on a component has been done with the left key of the mouse or the right key of the mouse?**
 
-> Answer
+> Comparing the MouseEventArgs, in case the Event is MouseButtons.Left, we are talking about the left click, if the Event is MouseButtons.Right its because the button is the right one.
