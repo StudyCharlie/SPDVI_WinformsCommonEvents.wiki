@@ -33,26 +33,26 @@ Click
 
 DoubleClick
 
-> test
+> Occurs when the component is double-clicked.
 
 MouseClick
 
-> test
+> Occurs when the control is clicked by the mouse.
 
 Scroll
 
-> test
+> Occurs when the control get scroll from the mouse.
 
 ValueChanged
 
-> test
+> Event raised when the value is changed on Control.
 
 -------------------------------------------------
 ### Behaviour
 
 SelectedIndexChanged
 
-> test
+> Event raised when the value of the Select Index is changed.
 
 -------------------------------------------------
 
@@ -60,146 +60,134 @@ SelectedIndexChanged
 
 Enter
 
-> test
+> Occurs when the control becomes the active control of the form.
 
 Leave
 
-> test
+> Occurs when the control is no longer the active control of the form.
 
 -------------------------------------------------
 ### Key
 
 KeyDown
 
-> test
+> Occurs when a Key is first pressed.
 
 KeyPress
 
-> test
+> Occurs when a Key is pressed and released.
 
 KeyUp
 
-> test
+> Occurs when a Key is released.
 
 -------------------------------------------------
 
 ### Mouse
 MouseDown
 
-> test
+> Occurs when the mouse pointer is over the components and a mouse button is pressed.
 
 MouseEnter
 
-> test
+> Occurs when the mouse enters the visible part of the control.
 
 MouseHover
 
-> test
+> Occurs when the mouse remains stationary inside of the control for an amount of time.
 
 MouseLeave
 
-> test
+> Occurs when the mouse leaves the visible part of the control.
 
 MouseMove
 
-> test
+> Occurs when the mouse pointer is moved over the component.
 
 MouseUp
 
-> test
+> Occurs when the mouse pointer is over the component and a mouse button is released.
 
 -------------------------------------------------
 
 ### **2. What’s the difference between ‘Click’ and ‘MouseClick’?**
 
-> Answer
-
-
+> The difference between Click and MouseClick is when we are talking about Click, we talking about when a COMPONENT is clicked, and MouseClick 
+works diferent, we are not talking about a component, the CONTROL is clicked by the mouse.
 
 ### **3. In design mode, when you double click a component, a new event handler is created for the ‘default’ event of that component. Which is the ‘default’ event for these components?**
 
-### Component
-
-> Answer
-
-### Default event
-
-> Answer
-
 ### Button
 
-> Answer
-
-### Click
-
-> Answer
+> Click
 
 ### CheckBox
 
-> Answer
+> CheckedChanged
 
 ### CheckedListBox
 
-> Answer
+> SelectedIndexChanged
 
 ### ComboBox
 
-> Answer
+> SelectedIndexChanged
 
 ### DateTimePicker
 
-> Answer
+> ValueChanged
 
 ### Label
 
-> Answer
+> Click
 
 ### LinkLabel
 
-> Answer
+> LinkClicked
 
 ### ListBox
 
-> Answer
+> SelectedIndexChanged
 
 ### ListView
 
-> Answer
+> SelectedIndexChanged
 
 ### PictureBox
 
-> Answer
+> Click
 
 ### ProgressBar
 
-> Answer
+> Click
 
 ### RadioButton
 
-> Answer
+> CheckedChanged.
 
 ### TextBox
 
-> Answer
+> TextChanged
 
 
 
 ### **4. Do all components in a form get the ‘focus’?**
 
-> Answer
+> Components like labels, images and progress bar for example, doesn't get the focus by default, but we can use the Property TabIndex
+for force the element to get the focus.
 
 
 
 
 ### **5. Name two actions in which a TextBox gets the focus?**
 
-> Answer
+> Clicking on it or Tab to inside of the TextBox.
 
 
 
 ### **6. If I click a line of a ListBox, do all the events Click, MouseClick, Enter, Leave, … trigger? Can only one action raise (trigger) several events?**
 
-> Answer
+> Yes of course, because it works like a one component, not as solo element.
 
 
 
